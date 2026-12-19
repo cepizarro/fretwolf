@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Fretwolf, la app para iPhone que te enseña guitarra paso a paso y escucha cómo tocas. Política de privacidad y soporte.">
+<title>Fretwolf · Privacidad y soporte</title>
+<link rel="icon" href="icono.png">
+<style>
+/* Una columna de lectura con el cielo nocturno de la app arriba y secciones claras abajo. */
+:root {
+  --bg: #f5f3ff;
+  --surface: #ffffff;
+  --fg: #1b1640;
+  --muted: #5d5880;
+  --line: #e4e0f5;
+  --accent: #6a4cf0;
+  --moon: #ffc83d;
+  --night: #1b1640;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #120f2b; --surface: #1d1942; --fg: #f1effb; --muted: #aaa5c9; --line: #2e2a5a; --accent: #a993ff; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font: 17px/1.65 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+header {
+  background: radial-gradient(circle at 50% 120%, #3a2c8f 0%, var(--night) 65%);
+  color: #fff; text-align: center; padding: 56px 20px 48px;
+}
+header img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 60px rgba(255, 200, 61, .45); }
+header h1 { margin: 18px 0 4px; font-size: 40px; letter-spacing: -.5px; }
+header p { margin: 0 auto; max-width: 34ch; color: #d9d4ff; }
+nav { display: flex; justify-content: center; gap: 22px; padding: 14px; border-bottom: 1px solid var(--line); background: var(--surface); font-weight: 600; }
+nav a { color: var(--accent); text-decoration: none; }
+main { max-width: 68ch; margin: 0 auto; padding: 12px 20px 64px; }
+h2 { margin: 44px 0 6px; font-size: 26px; }
+h3 { margin: 26px 0 4px; font-size: 19px; }
+.date { color: var(--muted); margin-top: 0; font-size: 15px; }
+.summary { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; padding: 6px 22px; }
+.summary li { margin: 10px 0; }
+a { color: var(--accent); }
+footer { text-align: center; color: var(--muted); font-size: 14px; padding: 0 20px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="icono.png" alt="Ícono de Fretwolf: la loba Lupe frente a la luna llena">
+  <h1>Fretwolf</h1>
+  <p>Aprende guitarra paso a paso. Lupe, la loba, escucha cómo tocas y te dice si sonó bien.</p>
+</header>
+<nav>
+  <a href="#privacidad">Privacidad</a>
+  <a href="#soporte">Soporte</a>
+</nav>
+<main>
+  <section id="privacidad">
+    <h2>Política de privacidad</h2>
+    <p class="date">Vigente desde el 19 de diciembre de 2026</p>
+    <p>Fretwolf no tiene cuentas, ni servidor, ni publicidad, ni analítica.</p>
+    <ul class="summary">
+      <li>No pedimos ni guardamos tu nombre, tu correo ni ningún dato personal.</li>
+      <li>Tu avance, tu racha y tus ajustes quedan guardados solo en tu iPhone.</li>
+      <li>El micrófono analiza el sonido de tu guitarra en el momento. El audio nunca se graba, se guarda ni se envía.</li>
+      <li>No vendemos ni compartimos datos y no te rastreamos.</li>
+    </ul>
+
+    <h3>Qué se guarda en tu iPhone</h3>
+    <p>Para que la app funcione sin conexión, Fretwolf guarda en el almacenamiento del propio iPhone tu avance en el curso, tu racha, tus gemas y vidas, tus misiones y logros, los ejercicios que te costaron y tus preferencias (el nombre que escribas, el tipo de guitarra, la notación, el modo zurdo, los sonidos y la hora del recordatorio). Esa información no sale del dispositivo. Para borrarla, usa Ajustes de la app › Reiniciar mi progreso, o elimina la app.</p>
+
+    <h3>Micrófono</h3>
+    <p>En los ejercicios de tocar, en el afinador y en la práctica de acordes, la app escucha el micrófono para reconocer qué nota o acorde suena. El análisis se hace en el iPhone, en tiempo real, y solo conserva si acertaste. No se graba audio ni se envía a ningún lado.</p>
+    <p>El permiso es opcional: sin él puedes seguir aprendiendo con los ejercicios de ver y escuchar. Puedes quitarlo cuando quieras en Ajustes del iPhone › Fretwolf.</p>
+
+    <h3>Recordatorios</h3>
+    <p>Si los activas, los recordatorios para practicar son notificaciones locales que programa el propio iPhone. No usan ningún servidor.</p>
+
+    <h3>Compras de Fretwolf PRO</h3>
+    <p>Las suscripciones y la compra de por vida se hacen con tu cuenta de Apple y las procesa Apple. Fretwolf no recibe tus datos de pago: la app solo consulta a la App Store si PRO está activo. Puedes administrar o cancelar tu suscripción en Ajustes del iPhone › tu nombre › Suscripciones.</p>
+
+    <h3>Menores de edad y cambios</h3>
+    <p>Fretwolf no recopila datos de nadie, tampoco de menores. Si esta política cambia, actualizaremos la fecha de vigencia en esta página.</p>
+  </section>
+
+  <section id="soporte">
+    <h2>Soporte</h2>
+    <h3>La app no reconoce lo que toco</h3>
+    <p>Afina primero con el afinador de la app. Toca cerca del iPhone, en un lugar sin ruido, y deja sonar la nota o el acorde un segundo. Si usas guitarra eléctrica sin amplificador, acerca el iPhone a las cuerdas.</p>
+    <h3>No puedo tocar en este momento</h3>
+    <p>En cualquier ejercicio de tocar, toca "No puedo tocar ahora": la app salta esos ejercicios por 15 minutos.</p>
+    <h3>Compré PRO y no aparece</h3>
+    <p>Ve a Ajustes de la app › Restaurar compras, con la misma cuenta de Apple con la que compraste.</p>
+    <h3>Escríbenos</h3>
+    <p><a href="mailto:cpizarrom@icloud.com?subject=Fretwolf">cpizarrom@icloud.com</a></p>
+  </section>
+</main>
+<footer>© 2026 Crispiz · Fretwolf</footer>
+</body>
+</html>
