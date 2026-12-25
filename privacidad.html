@@ -9,17 +9,17 @@
 <style>
 /* Una columna de lectura con el cielo nocturno de la app arriba y secciones claras abajo. */
 :root {
-  --bg: #f5f3ff;
+  --bg: #f7f4ef;
   --surface: #ffffff;
-  --fg: #1b1640;
-  --muted: #5d5880;
-  --line: #e4e0f5;
-  --accent: #6a4cf0;
+  --fg: #211e1d;
+  --muted: #665e57;
+  --line: #e6dfd6;
+  --accent: #8a5a1f;
   --moon: #ffc83d;
-  --night: #1b1640;
+  --night: #171514;
 }
 @media (prefers-color-scheme: dark) {
-  :root { --bg: #120f2b; --surface: #1d1942; --fg: #f1effb; --muted: #aaa5c9; --line: #2e2a5a; --accent: #a993ff; color-scheme: dark; }
+  :root { --bg: #0d0c0c; --surface: #211e1d; --fg: #f7f4ef; --muted: #b5aea8; --line: #3a3430; --accent: #d9a066; color-scheme: dark; }
 }
 * { box-sizing: border-box; }
 body {
@@ -27,12 +27,12 @@ body {
   font: 17px/1.65 ui-rounded, "SF Pro Rounded", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 header {
-  background: radial-gradient(circle at 50% 120%, #3a2c8f 0%, var(--night) 65%);
+  background: radial-gradient(circle at 50% 120%, #5c4632 0%, var(--night) 65%);
   color: #fff; text-align: center; padding: 56px 20px 48px;
 }
 header img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 60px rgba(255, 200, 61, .45); }
 header h1 { margin: 18px 0 4px; font-size: 40px; letter-spacing: -.5px; }
-header p { margin: 0 auto; max-width: 34ch; color: #d9d4ff; }
+header p { margin: 0 auto; max-width: 34ch; color: #d8cfc5; }
 nav { display: flex; justify-content: center; gap: 22px; padding: 14px; border-bottom: 1px solid var(--line); background: var(--surface); font-weight: 600; }
 nav a { color: var(--accent); text-decoration: none; }
 main { max-width: 68ch; margin: 0 auto; padding: 12px 20px 64px; }
